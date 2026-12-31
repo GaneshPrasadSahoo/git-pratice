@@ -2,6 +2,7 @@
 __pycache__/
 *.py[codz]
 *$py.class
+app1.py
 
 # C extensions
 *.so
